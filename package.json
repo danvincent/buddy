@@ -1,0 +1,17 @@
+{
+  "name": "buddy",
+  "version": "0.1.0",
+  "description": "Self-contained Linux REPL coding agent: Plan/Do modes, one async bash tool, direct Copilot + OpenCode Zen/Go inference",
+  "type": "module",
+  "bin": { "buddy": "./src/main.ts" },
+  "scripts": {
+    "start": "bun src/main.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "benchmark": "bun scripts/benchmark.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.5.0"
+  }
+}
